@@ -1,0 +1,18 @@
+# R
+.Rhistory
+.RData
+Rplots.pdf
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+.DS_Store
+
+# Course material (not ours to redistribute)
+lectures/
+writeup/
