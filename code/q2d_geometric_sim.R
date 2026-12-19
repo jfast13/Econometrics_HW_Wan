@@ -8,6 +8,7 @@
 # in phi* uses one extra uniform draw U per sample: reject if T = 0, or
 # if T = 1 and U < 0.3.
 
+source("code/00_setup.R")
 set.seed(SEED)
 
 R = 5000
